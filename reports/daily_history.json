@@ -462,5 +462,21 @@
       "brier": 0.21956545190235882,
       "mae_margin": 11.228071294408247
     }
+  },
+  {
+    "ts_utc": "2026-12-02T08:30:59Z",
+    "source": "espn",
+    "shipped": false,
+    "gate_reason": "wf_ll 0.862628 worse than baseline 0.544924; keep prior",
+    "walk_forward_log_loss": 0.862628,
+    "metrics": {
+      "n_finished": 325,
+      "n_upcoming": 901,
+      "n_train": 4015,
+      "accuracy": 0.6369230769230769,
+      "log_loss": 0.6422160075874888,
+      "brier": 0.2258128848077958,
+      "mae_margin": 11.292494670160348
+    }
   }
 ]
