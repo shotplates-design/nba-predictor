@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-16T04:58:25 UTC",
+  "generated_et": "2026-12-16T20:11:00 UTC",
   "label": "2026-27_live_leak_free_logistic",
   "leak_free": true,
   "train_seasons": [
@@ -12,9 +12,9 @@
   "finished_metrics": {
     "n": 399,
     "accuracy": 0.631578947368421,
-    "log_loss": 0.646638850623689,
-    "brier": 0.22752018685890607,
-    "margin_mae": 11.296340249588566
+    "log_loss": 0.6467562882068479,
+    "brier": 0.22757993591953304,
+    "margin_mae": 11.301374238580886
   },
   "finished_n": 399,
   "upcoming_n": 832,
@@ -36,11 +36,11 @@
     "NET_DIFF",
     "IMPLIED_MARGIN"
   ],
-  "walk_forward_log_loss": 0.763464,
-  "log_loss": 0.646638850623689,
+  "walk_forward_log_loss": 0.76443,
+  "log_loss": 0.6467562882068479,
   "accuracy": 0.631578947368421,
-  "brier": 0.22752018685890607,
-  "updated_at_utc": "2026-12-16T04:58:25Z",
+  "brier": 0.22757993591953304,
+  "updated_at_utc": "2026-12-16T20:11:00Z",
   "data_source": "espn",
   "analysis_only_no_betting": true,
   "caveats": [
@@ -50,5 +50,5 @@
     "Analysis only \u2014 no betting picks, odds, or wager recommendations."
   ],
   "shipped": false,
-  "gate_reason": "wf_ll 0.763464 worse than baseline 0.544924; keep prior"
+  "gate_reason": "wf_ll 0.764430 worse than baseline 0.544924; keep prior"
 }
