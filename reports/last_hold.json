@@ -1,5 +1,5 @@
 {
-  "generated_et": "2026-12-30T23:13:23 UTC",
+  "generated_et": "2026-12-31T18:25:49 UTC",
   "label": "2026-27_live_leak_free_logistic",
   "leak_free": true,
   "train_seasons": [
@@ -7,17 +7,17 @@
     "2024-25",
     "2025-26"
   ],
-  "train_n": 4196,
+  "train_n": 4202,
   "test_season": "2026-27",
   "finished_metrics": {
-    "n": 506,
-    "accuracy": 0.6442687747035574,
-    "log_loss": 0.6321304440121831,
-    "brier": 0.22126764148035585,
-    "margin_mae": 11.343718597642706
+    "n": 512,
+    "accuracy": 0.646484375,
+    "log_loss": 0.6284027347927064,
+    "brier": 0.2197487986671104,
+    "margin_mae": 11.298490478412074
   },
-  "finished_n": 506,
-  "upcoming_n": 725,
+  "finished_n": 512,
+  "upcoming_n": 719,
   "feature_cols": [
     "HOME_ELO",
     "AWAY_ELO",
@@ -36,11 +36,11 @@
     "NET_DIFF",
     "IMPLIED_MARGIN"
   ],
-  "walk_forward_log_loss": 0.620432,
-  "log_loss": 0.6321304440121831,
-  "accuracy": 0.6442687747035574,
-  "brier": 0.22126764148035585,
-  "updated_at_utc": "2026-12-30T23:13:23Z",
+  "walk_forward_log_loss": 0.575545,
+  "log_loss": 0.6284027347927064,
+  "accuracy": 0.646484375,
+  "brier": 0.2197487986671104,
+  "updated_at_utc": "2026-12-31T18:25:49Z",
   "data_source": "espn",
   "analysis_only_no_betting": true,
   "caveats": [
@@ -50,5 +50,5 @@
     "Analysis only \u2014 no betting picks, odds, or wager recommendations."
   ],
   "shipped": false,
-  "gate_reason": "wf_ll 0.620432 worse than baseline 0.544924; keep prior"
+  "gate_reason": "wf_ll 0.575545 worse than baseline 0.544924; keep prior"
 }
